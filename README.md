@@ -37,3 +37,7 @@ Tools Used
 - ChatGPT
 - Claude
 - Google Workspace
+
+## Additional Documentation
+
+See also: [Voice Agent Use Cases](voice-agent-use-cases.md)
