@@ -1,2 +1,39 @@
-# executive-ai-workflows
-Prompt systems and AI-assisted workflows for executive support and operations.
+# Executive AI Workflows
+
+Collection of practical AI workflows I use to improve executive support and operations.
+
+## Included Workflows
+
+### 1. Executive Brief Prep Prompt
+Use AI to generate:
+- Meeting briefing summaries
+- Stakeholder prep notes
+- Talking point drafts
+- Follow-up action trackers
+
+Sample Prompt:
+"Summarize these meeting notes into a one-page executive brief with risks, decisions needed, and action items."
+
+---
+
+### 2. Travel Planning Assistant Workflow
+Prompt chain for:
+- Multi-city itineraries
+- Travel contingency planning
+- Time zone-aware scheduling
+- Executive travel briefing packets
+
+---
+
+### 3. Calendar Conflict Resolution Prompt
+Prompt system for identifying:
+- Scheduling conflicts
+- Priority tradeoffs
+- Alternative scheduling recommendations
+
+---
+
+Tools Used
+- ChatGPT
+- Claude
+- Google Workspace
