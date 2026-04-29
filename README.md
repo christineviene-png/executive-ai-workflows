@@ -1,6 +1,6 @@
 # Executive AI Workflows
 
-Prompt systems and AI-assisted workflows for executive support and operational coordination.
+Collection of practical AI workflows I use to improve executive support and operations.
 
 ## Included Workflows
 
